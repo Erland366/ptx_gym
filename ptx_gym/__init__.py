@@ -6,6 +6,9 @@ from importlib import import_module
 os.environ.setdefault("TRITON_BACKENDS_IN_TREE", "1")
 
 _EXPORTS = {
+    "BitEqualityEvaluator": "ptx_gym.evaluation.bit_equality_verifier",
+    "BitEqualityResult": "ptx_gym.evaluation.bit_equality_verifier",
+    "KernelCode": "ptx_gym.evaluation.bit_equality_verifier",
     "CompilationResult": "ptx_gym.evaluation.compilation",
     "EvaluatedCandidate": "ptx_gym.evaluation.types",
     "KernelTuningResult": "ptx_gym.kernels.base",
